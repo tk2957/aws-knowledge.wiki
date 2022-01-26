@@ -1,3 +1,4 @@
+**各ハンズオンと資料(PDF)のリンクです。**<br><br>
 [2.5.1 AWS 上で静的な Web サイトを公開しよう！](https://pages.awscloud.com/JAPAN-event-OE-Hands-on-for-Beginners-StaticWebsiteHosting-2020-reg-event-CP_1216.html)
 [[PDF]](https://pages.awscloud.com/rs/112-TZM-766/images/AWS%20Hands-on%20for%20Beginners%20-%20Static%20Web%20Hosting%20on%20S3.pdf)<br><br>
 [2.5.2 サーバーレスアーキテクチャで翻訳 Web API を構築する](https://pages.awscloud.com/event_JAPAN_Hands-on-for-Beginners-Serverless-2019_Contents.html)
