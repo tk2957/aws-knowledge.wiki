@@ -1,5 +1,6 @@
 ## 2.インターネット環境からパブリックEC2を経由してプライベートEC2へアクセスしたい
 ***
+<span style='color: #ff0000;'>※本手順はAWSアカウントおよびIAMユーザの作成、必要なIAMポリシーがIAMユーザに対して割り当てられていることを前提とする</span><br><br>
 **構成図**
 ![AWS構成図02](https://user-images.githubusercontent.com/98445455/151139822-ccfe3ef6-c20f-4a3d-9bc5-37dde0b26589.jpg)
 | 設定の流れ                                                                                                                                                              |
