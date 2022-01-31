@@ -5,6 +5,7 @@
 4. [サービス毎のLambdaの呼び出しかたを調べたい](https://docs.aws.amazon.com/ja_jp/lambda/latest/dg/lambda-services.html)
 5. [PythonでTranscribeを使用する場合のSDKの使い方を調べたい](https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/transcribe.html)
 6. [PythonでComprehendを使用する場合のSDKの使い方を調べたい](https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/comprehend.html)
+7. [Lambdaを利用して、EC2の起動、停止を実行したい](https://aws.amazon.com/jp/premiumsupport/knowledge-center/start-stop-lambda-eventbridge/)
 
 ## 【SAM】
 1. [YAMLファイルに記述するLambda関数の作成(AWS::Serverless::Function)に必要なプロパティを調べたい](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/sam-resource-function.html)
