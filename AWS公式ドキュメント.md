@@ -26,3 +26,8 @@
 
 ## 【CodeBuild】
 1. [buildspecの書き方を調べたい](https://docs.aws.amazon.com/ja_jp/codebuild/latest/userguide/build-spec-ref.html)
+   
+## 【Systems Manager】
+1. SSMエージェントのインストール方法を調べたい
+   1. [Windows](https://docs.aws.amazon.com/ja_jp/systems-manager/latest/userguide/sysman-install-win.html)
+   2. [Linux](https://docs.aws.amazon.com/ja_jp/systems-manager/latest/userguide/sysman-manual-agent-install.html)
