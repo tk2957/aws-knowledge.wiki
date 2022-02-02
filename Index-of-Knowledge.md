@@ -1,4 +1,4 @@
-1. [Cloud9の「AWS Resource」タブが表示されない場合の対処方法](Knowledges/Knowlege01)
+1. [Cloud9の「AWS Resource」タブが表示されない場合の対処方法](Knowlege01)
 2. []()
 3. []()
 4. []()
