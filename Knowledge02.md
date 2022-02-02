@@ -4,8 +4,8 @@ Cloud9にインストールされているpythonが3.7であったため、pytho
 現状、Cloud9上からLambda関数を作成する場合のランタイムで選択可能なPythonは3.6しかありません。
  
 【エラーメッセージ】<br>
-    Title:Error creating serverless application
-    ErrorMessage:The following error was encountered when attempting to create your serverless application
+    Title:Error creating serverless application<br>
+    ErrorMessage:The following error was encountered when attempting to create your serverless application<br>
     Command failed: virtualenv venv -p python3.6<br />
 
 【環境情報】<br>
