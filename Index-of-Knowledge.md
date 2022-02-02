@@ -1,6 +1,6 @@
 1. [Cloud9の「AWS Resource」タブが表示されない場合の対処方法](Knowlege01)
-2. []()
-3. []()
+2. [Cloud9でランタイム「Python3.6」を選択してLambda関数を作成する際、エラーで失敗する](Knowlege2)
+3. [AmplifyコンソールでCodeCommitからホスティングする際、ビルドに失敗する](Knowledge03)
 4. []()
 5. []()
 6. []()
