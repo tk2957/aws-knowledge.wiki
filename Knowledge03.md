@@ -18,7 +18,7 @@
 　（正）  <br>
 　"Resource": [
                　 "arn:aws:codecommit:us-east-2:695370840371:wildrydes-site"<br>        //CodeCommitの画面からリソースIDは確認できます<br>
-                
+               
 【対応】<br>
 　既存のAmplify用のロールを削除し、Amplifyコンソールから「ウェブアプリケーションをホスト」を再実行する。<br>
 　もしくはAmplify用のロールにアタッチされているポリシーを修正する。<br>
