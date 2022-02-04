@@ -2,7 +2,7 @@
 2. [Cloud9でランタイム「Python3.6」を選択してLambda関数を作成する際、エラーで失敗する](Knowledge02)
 3. [AmplifyコンソールでCodeCommitからホスティングする際、ビルドに失敗する](Knowledge03)
 4. [Windows端末からPrivate環境下のWindowsサーバにSSMポートフォワード経由でRDPする方法](Knowledge04)
-5. []()
+5. [Quick Setup でSystems Managerに必要な設定を素早く一括でしたい](Knowledge05)
 6. []()
 7. []()
 8. []()
