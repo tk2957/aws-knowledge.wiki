@@ -3,7 +3,7 @@
 3. [AmplifyコンソールでCodeCommitからホスティングする際、ビルドに失敗する](Knowledge03)
 4. [Windows端末からPrivate環境下のWindowsサーバにSSMポートフォワード経由でRDPする方法](Knowledge04)
 5. [Quick Setup でSystems Managerに必要な設定を素早く一括でしたい](Knowledge05)
-6. []()
+6. [CloudFront を使用して、Amazon S3 でホストされた静的ウェブサイトを公開する](Knowledge06)
 7. []()
 8. []()
 9. []()

@@ -31,3 +31,7 @@
 1. SSMエージェントのインストール方法を調べたい
    1. [Windows](https://docs.aws.amazon.com/ja_jp/systems-manager/latest/userguide/sysman-install-win.html)
    2. [Linux](https://docs.aws.amazon.com/ja_jp/systems-manager/latest/userguide/sysman-manual-agent-install.html)
+
+## 【IAM】
+1. [JSONポリシーに記載可能な項目を調べたい](https://docs.aws.amazon.com/ja_jp/IAM/latest/UserGuide/reference_policies_elements.html)
+
