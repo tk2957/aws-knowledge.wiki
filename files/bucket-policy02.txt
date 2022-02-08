@@ -10,8 +10,8 @@
             "Condition": {
                 "NotIpAddress": {
                     "aws:SourceIp": [
-                        "[IPアドレス1]/32",
-                        "[IPアドレス2]/32"
+                        "[IP-ADDRESS1]/32",
+                        "[IP-ADDRESS2]/32"
                     ]
                 }
             }
