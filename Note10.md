@@ -1,4 +1,4 @@
-## 10.Session Managerを使用してAWSコンソール上からEC２へ接続したい　※CLI操作のみ
+## Session Managerを使用してAWSコンソール上からEC２へ接続したい　※CLI操作のみ
 ***
 <span style='color: #ff0000;'>※本手順はAWSアカウントおよびIAMユーザの作成、必要なIAMポリシーがIAMユーザに対して割り当てられていることを前提とする</span><br><br>
 | 設定の流れ                                                                                                                                                           |

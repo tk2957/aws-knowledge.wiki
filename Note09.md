@@ -1,4 +1,4 @@
-## 9.Fleet Managerを使用してAWSコンソール上からEC2へ接続したい　※GUI操作可能
+## Fleet Managerを使用してAWSコンソール上からEC2へ接続したい　※GUI操作可能
 ***
 <span style='color: #ff0000;'>※本手順はAWSアカウントおよびIAMユーザの作成、必要なIAMポリシーがIAMユーザに対して割り当てられていることを前提とする</span><br><br>
 

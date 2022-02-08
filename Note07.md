@@ -1,4 +1,4 @@
-## 7.VPCとオンプレミス環境をSito-to-Sito VPN接続させたい
+## VPCとオンプレミス環境をSito-to-Sito VPN接続させたい
 ***
 <span style='color: #ff0000;'>※本手順はAWSアカウントおよびIAMユーザの作成、必要なIAMポリシーがIAMユーザに対して割り当てられていることを前提とする</span><br><br>
 **構成図**

@@ -1,4 +1,4 @@
-## 5.Windows系のEC2にEBSボリュームを追加したい
+## Windows系のEC2にEBSボリュームを追加したい
 ***
 <span style='color: #ff0000;'>※本手順はAWSアカウントおよびIAMユーザの作成、必要なIAMポリシーがIAMユーザに対して割り当てられていることを前提とする</span><br><br>
 | 設定の流れ                                                      |
