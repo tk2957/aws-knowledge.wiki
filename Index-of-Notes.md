@@ -10,7 +10,7 @@
 10. [Session Managerを使用してAWSコンソール上からEC２へ接続したい　※CLI操作のみ](Note10)
 11. [S3 を使用して静的ウェブサイトをホスティングする](Note11)
 12. [ELBを使用してWEBサーバの負荷分散を行いたい](Note12)
-13. []()
+13. [【API Gateway】Lambda関数を呼び出すAPIの作成の流れ（APIタイプ：REST API））](Note13)
 14. []()
 15. []()
 16. []()
