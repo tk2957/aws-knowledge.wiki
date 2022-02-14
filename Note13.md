@@ -2,7 +2,7 @@
 ***
 公式ドキュメント：https://docs.aws.amazon.com/ja_jp/apigateway/latest/developerguide/how-to-create-api.html
 <br><br>
-空白「」は適当な名前を設定する箇所。<br>
+空白「」は任意の名前もしくは値を設定する箇所。<br>
 ハイフン「-」は基本設定しなくてもよい箇所。<br>
 チェック「✓」は有効化する箇所。<br><br>
 １．APIを作成
