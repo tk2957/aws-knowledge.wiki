@@ -1,4 +1,4 @@
-## 【API Gateway】Lambda関数を呼び出す作成の流れ（APIタイプ：REST API）
+## 【API Gateway】Lambda関数を呼び出すAPI作成の流れ（APIタイプ：REST API）
 ***
 公式ドキュメント：https://docs.aws.amazon.com/ja_jp/apigateway/latest/developerguide/how-to-create-api.html
 <br><br>
