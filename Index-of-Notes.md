@@ -12,7 +12,7 @@
 12. [ELBを使用してWEBサーバの負荷分散を行いたい](Note12)
 13. [【API Gateway】Lambda関数を呼び出すAPI作成の流れ（APIタイプ：REST API）](Note13)
 14. [RDS for PostgreSQLの作成→リストア→データ確認までの流れ](Note14)
-15. []()
+15. [JavaからRDS for PostgreSQLにJDBCで接続する](Note15)
 16. []()
 17. []()
 18. []()
