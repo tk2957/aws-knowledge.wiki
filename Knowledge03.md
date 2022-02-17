@@ -6,7 +6,7 @@
 　Make sure that your request includes only valid commit IDs, and then try again.<br>
  
 【環境情報】<br>
-リポジトリ：CodeCommit<br>
+　リポジトリ：CodeCommit<br>
  
 【原因】<br>
 　作成時に作成されるロールにアタッチされたポリシーが適切でないため、リポジトリ(CodeCommit)へアクセスできず、ビルドに失敗する。<br>

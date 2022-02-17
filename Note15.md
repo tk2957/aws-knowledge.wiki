@@ -19,7 +19,7 @@ Cloud9に配置したjavaプログラムから同じVPC内のRDSへJDBC経由で
     Cloud9にはデフォルトでJavaがインストールされていますが、本手順では別のバージョン(Jave8)をインストールして使用します。<br>
     インストールおよび別のバージョンへの切り替え方法は下記リンクの公式ドキュメントを参照してください。<br>
     https://docs.aws.amazon.com/ja_jp/cloud9/latest/user-guide/sample-java.html
-    <br>
+    <br><br>
     ④Javaの環境変数を設定<br>
     ```
     $ sudo vi ~/.bash_profile
@@ -34,11 +34,11 @@ Cloud9に配置したjavaプログラムから同じVPC内のRDSへJDBC経由で
     ```
     $ source ~/.bash_profile
     ```
-    ⑤jdbcをCloud9へアップロード<br>
+    ⑥「jdbcをCloud9へアップロード<br>
     下記サイトからjdbcをダウンロードしてCloud9のIDE画面上部にある「File > Upload Local FIles」から任意のディレクトリへアップロード。<br>
     https://jdbc.postgresql.org/download.html
     <br><br>
-* JavaプログラムからPostgreSQLへSQLを実行<br>
+* **JavaプログラムからPostgreSQLへSQLを実行**<br>
     ①jdbcを配置したフォルダ内にアクセス用のjavaプログラムを作成<br>
     ``test.java``
     ```
