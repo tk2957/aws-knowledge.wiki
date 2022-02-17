@@ -40,7 +40,6 @@ Cloud9に配置したjavaプログラムから同じVPC内のRDSへJDBC経由で
     <br><br>
 * JavaプログラムからPostgreSQLへSQLを実行<br>
     ①jdbcを配置したフォルダ内にアクセス用のjavaプログラムを作成<br>
-    下記のサンプルを参考にしてください<br>
     ``test.java``
     ```
     import java.sql.Connection;
@@ -95,7 +94,7 @@ Cloud9に配置したjavaプログラムから同じVPC内のRDSへJDBC経由で
         }
     }
     ```
-    上記のサンプルコードを引用したサイトはhttps://qiita.com/です。 <span style="font-size: 50%">注1</span>
+    上記のサンプルコードを参考にしたサイトはhttps://qiita.com/です。 <span style="font-size: 50%">注1</span>
     <br><br>
     ②jdbcのクラスパスを含めてjavaファイルをコンパイル
     ```
