@@ -6,7 +6,7 @@ Cloud9に配置したjavaプログラムから同じVPC内のRDSへJDBC経由で
 ![img](img/aws14-1.jpg)<br>
 * **Cloud9の環境設定**<br>
     Cloud9およびRDSの構築は完了している前提で記載してます。<br>
-    RDS for PostgreSQLの構築は[Note14](No14)を参照。<br>
+    RDS for PostgreSQLの構築は[Note14](Note14)を参照。<br>
     ①AWSコンソール画面からcloud9のIDE画面を開く<br>
     ②PostgreSQL13をインストール<br>
     本手順で下記コマンドを実行してpostgreSQL13をインストールします。
