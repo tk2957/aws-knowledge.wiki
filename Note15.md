@@ -14,9 +14,9 @@ Cloud9に配置したjavaプログラムから同じVPC内のRDSへJDBC経由で
     $ amazon-linux-extras
     $ sudo amazon-linux-extras install postgresql13
     ```
-    ※yumでもインスール可能ですがインストール可能なバージョンが少し古いため（13のインスールはダメでした）Amazon Linux2で用意されているExtras Library と呼ばれるパッケージ群からインストールしてます。<br><br>
+    ※yumでもインスール可能ですがインストール可能なバージョンが少し古いため（13のインストールはダメでした）Amazon Linux2で用意されているExtras Library と呼ばれるパッケージ群からインストールしてます。<br><br>
     ③Cloud9にJavaをインストール<br>
-    Cloud9にはデフォルトでJavaがインスールされていますが、本手順では別のバージョン(Jave8)をインストールして使用します。<br>
+    Cloud9にはデフォルトでJavaがインストールされていますが、本手順では別のバージョン(Jave8)をインストールして使用します。<br>
     インストールおよび別のバージョンへの切り替え方法は下記リンクの公式ドキュメントを参照してください。<br>
     https://docs.aws.amazon.com/ja_jp/cloud9/latest/user-guide/sample-java.html
     <br>
@@ -37,10 +37,10 @@ Cloud9に配置したjavaプログラムから同じVPC内のRDSへJDBC経由で
     ⑤jdbcをCloud9へアップロード<br>
     下記サイトからjdbcをダウンロードしてCloud9のIDE画面上部にある「File > Upload Local FIles」から任意のディレクトリへアップロード。<br>
     https://jdbc.postgresql.org/download.html
-    <br>
+    <br><br>
 * JavaプログラムからPostgreSQLへSQLを実行<br>
     ①jdbcを配置したフォルダ内にアクセス用のjavaプログラムを作成<br>
-    下記のサンプルを参考にしてください。<br>
+    下記のサンプルを参考にしてください<br>
     ``test.java``
     ```
     import java.sql.Connection;
@@ -95,7 +95,7 @@ Cloud9に配置したjavaプログラムから同じVPC内のRDSへJDBC経由で
         }
     }
     ```
-    上記のサンプルコードを引用したサイトはhttps://qiita.com/です。 <span style="font-size: 50%">[注1](#note1)</span>
+    上記のサンプルコードを引用したサイトはhttps://qiita.com/です。 <span style="font-size: 50%">注1</span>
     <br><br>
     ②jdbcのクラスパスを含めてjavaファイルをコンパイル
     ```
@@ -107,7 +107,6 @@ Cloud9に配置したjavaプログラムから同じVPC内のRDSへJDBC経由で
     ```
 <br>
 参考：<br>
-<a id="note1">注1</a>）
 
-[Qita JavaからPostgreSQLへ接続 JavaからPostgreSQLへ接続する 2022年2月17日](https://qiita.com/mimitaro/items/7628c86ad8c69dfd3f03)
+注1）[Qita JavaからPostgreSQLへ接続 JavaからPostgreSQLへ接続する 2022年2月17日](https://qiita.com/mimitaro/items/7628c86ad8c69dfd3f03)
 <br>
